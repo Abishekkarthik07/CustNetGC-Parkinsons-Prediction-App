@@ -1,0 +1,17 @@
+# Audio + ML pipeline
+gradio>=4.0
+librosa>=0.10
+soundfile>=0.12
+numpy>=1.24
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.7
+pillow>=10.0
+scikit-learn>=1.4
+
+# Deep learning + boosting (CustNetGC ensemble)
+tensorflow>=2.15
+catboost>=1.2
+
+# Notebook (research artifact)
+jupyter>=1.0
